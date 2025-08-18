@@ -66,7 +66,7 @@ const getStyles = () => {
 export default function Card({ setRefresh, url, image }: Props) {
   const styles = getStyles();
   const url_obj = new URL(url);
-  console.log(`${url_obj.protocol}//${url_obj.host}${image.url}`);
+  // console.log(`${url_obj.protocol}//${url_obj.host}${image.url}`);
   const URL_BASE = `${url_obj.protocol}//${url_obj.host}`;
   const urlImageMutation = `${url_obj.protocol}//${url_obj.host}${image.url}`;
   const onDeleteAttr = async () => {
